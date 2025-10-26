@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Online Course Registration</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:50px;
+            background-color: #f4f4f4;
+        }
+        .contanier
+        {
+            max-width: 400px;
+            background-color: white;
+            padding: 20px;
+             border-radius:10px ;
+             box-shadow: 0px opx 10px gray;
+        }
+        h2{
+            text-align: center;
+        }
+        input,select{
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button{
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background: blue;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background: darkblue;
+        }
+    </style>
+    </head>
+    <body>
+        <div class=" conainer">
+            <h2>Course Registration</h2>
+            <form>
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br>
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+                <br>
+                <label for="Course">Select Course:</label>
+                <select id="Course" name="Course" required>
+                    <option value="">--Choose a Course--</option>
+                    <option value="Web_development">Web Development</option>
+                    <option value="data_science">Data Sceince </option>
+                    <option value="ai_ml">AI&Machine Learning</option>
+                    <option value="cyber security">Cyber Security</option>
+                </select>
+                <button type="submit">Register</button>
+            </form>
+        </div>
+    </body>
+</html>
